@@ -18,6 +18,9 @@ namespace WebApiNewTemp.Controllers
 
         }
 
+
+
+
         [HttpDelete]
         public ActionResult Delete(int id)
         {
