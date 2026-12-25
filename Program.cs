@@ -31,7 +31,8 @@ namespace WebApiNewTemp
             }
 
             var allowedOrigins = builder.Configuration.GetSection("Cors:AllowedOrigins").Get<string[]>()
-                                 ?? new[] { "http://localhost:4200" };
+                                 ?? new[] { "http://localhost:4200", "https://rama098.github.io" }
+            ;
 
             builder.Services.AddControllers()
                 .AddJsonOptions(options =>
